@@ -3,7 +3,7 @@
 ###
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=speech&height=100&section=header&reversal=true&text=Currently%20studying%20computer%20science%20and%20learning%20how%20fun%20it%20is%20to%20make%20games!&fontSize=21&fontColor=000000&fontAlign=50&fontAlignY=43&stroke=-&strokeWidth=0&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=FFFFFF"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=speech&height=100&section=header&reversal=true&text=Currently%20studying%20computer%20science%20and%20learning%20how%20fun%20it%20is%20to%20make%20games!&fontSize=21&fontColor=ffffff&fontAlign=50&fontAlignY=43&stroke=-&strokeWidth=0&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=262626"  />
   <img align="left" height="250" src="https://i.postimg.cc/fysqdpB5/Pinguim.png"  />
 </div>
 
