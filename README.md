@@ -48,12 +48,12 @@
 
 <div align="center">
   <p align="center">Where to find me:</p>
-  <a href="https://www.linkedin.com/in/victorcarraly/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://parlatore1.itch.io/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=itch.io&logo=itch&label=&color=fa5c5c&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="itch logo"  />
-  </a>
+  <div align="center">
+    
+  [![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)](https://www.linkedin.com/in/victorcarraly/)
+  [![Itch.io](https://img.shields.io/static/v1?message=itch.io&logo=itch&label=&color=fa5c5c&logoColor=white&labelColor=&style=for-the-badge)](https://parlatore1.itch.io/)
+  
+  </div>
 </div>
 
 ###
