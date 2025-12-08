@@ -4,7 +4,7 @@
     .path { fill: #262626; stroke: #ffffff; stroke-width: 2px; }
   </style>
 
-  <path class="path" d="M 40 10 Q 10 10 10 40 L 10 70 Q 10 100 40 100 L 150 100 L 170 115 L 180 100 L 760 100 Q 790 100 790 70 L 790 40 Q 790 10 760 10 Z" />
+  <path class="path" d="M 40 10 Q 10 10 10 40 L 10 70 Q 10 100 40 100 L 80 100 L 100 115 L 110 100 L 760 100 Q 790 100 790 70 L 790 40 Q 790 10 760 10 Z" />
 
   <text x="400" y="62" text-anchor="middle" class="text">Currently studying computer science and learning how fun it is to make games!</text>
 </svg>
