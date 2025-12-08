@@ -3,7 +3,7 @@
 ###
 
 <div>
-  <img style="100%" src="https://raw.githubusercontent.com/vcarraly/vcarraly/main/speech_bubble.svg" />
+  <img style="100%" src="speech_bubble.svg" />
   <img align="left" height="250" src="https://i.postimg.cc/fysqdpB5/Pinguim.png"  />
 </div>
 
