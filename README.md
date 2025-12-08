@@ -35,13 +35,13 @@
 ###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=vcarraly&locale=en&mode=daily&theme=apprentice&hide_border=false&border_radius=5&order=3" height="250" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=carraly&locale=en&mode=daily&theme=apprentice&hide_border=false&border_radius=5&order=3" height="250" alt="streak graph"  />
   <br>
   <br>
-  <img src="https://github-profile-trophy.vercel.app?username=vcarraly&theme=apprentice&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+  <img src="https://github-profile-trophy.vercel.app?username=carraly&theme=apprentice&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
   <br>
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vcarraly&radius=16&theme=minimal&area=false&order=5&hide_border=false&hide_title=false&custom_title=Contribution&color=ffffff&bg_color=262626&line=ffffff&point=ffffaf" height="300" alt="activity-graph graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carraly&radius=16&theme=minimal&area=false&order=5&hide_border=false&hide_title=false&custom_title=Contribution&color=ffffff&bg_color=262626&line=ffffff&point=ffffaf" height="300" alt="activity-graph graph"  />
 </div>
 
 ###
