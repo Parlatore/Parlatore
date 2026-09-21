@@ -44,7 +44,6 @@
   <img src="https://streak-stats.demolab.com?user=carraly&locale=en&mode=daily&theme=apprentice&hide_border=false&border_radius=5&order=3" height="250" alt="streak graph"  />
   <br>
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carraly&radius=16&theme=minimal&area=false&order=5&hide_border=false&hide_title=false&custom_title=Contribution&color=ffffff&bg_color=262626&line=ffffff&point=ffffaf" height="300" alt="activity-graph graph"  />
 </div>
 
 ###
